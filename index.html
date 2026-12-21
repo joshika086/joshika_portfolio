@@ -1,0 +1,658 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Joshika V. P. - Software Developer Portfolio">
+
+    <title>Joshika V. P. | Software Developer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                Joshika<span>.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Open navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-contact">Let's Talk ↗</a>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <main>
+
+    <section class="hero" id="home">
+
+        <div class="hero-grid"></div>
+
+        <!-- ACTUAL THREE.JS 3D SCENE -->
+        <div class="scene-container">
+            <canvas id="heroCanvas"
+                    aria-label="Animated 3D geometric artwork"></canvas>
+        </div>
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <div class="availability">
+                <span class="status-dot"></span>
+                ENGINEERING STUDENT · CLASS OF 2028
+            </div>
+
+            <p class="hero-intro">HELLO, I'M</p>
+
+            <h1>
+                Joshika <span>V. P.</span>
+            </h1>
+
+            <h2>Software Developer</h2>
+
+            <p class="hero-description">
+                An engineering student passionate about Java,
+                problem-solving and developing practical
+                software applications.
+            </p>
+
+            <div class="hero-actions">
+
+                <a href="#projects" class="button button-primary">
+                    Explore My Projects
+                    <span>↗</span>
+                </a>
+
+                <a href="assets/resume/Joshika_Resume.pdf"
+                   class="button button-outline"
+                   download>
+                    Download Resume ↓
+                </a>
+
+            </div>
+
+            <div class="hero-socials">
+
+                <a href="https://github.com/joshika086"
+                   target="_blank" rel="noopener noreferrer">
+                    GitHub ↗
+                </a>
+
+                <a href="https://www.linkedin.com/in/joshika-periyasamy-12928a34a"
+                   target="_blank" rel="noopener noreferrer">
+                    LinkedIn ↗
+                </a>
+
+                <a href="https://leetcode.com/u/_JOSHIKA_/"
+                   target="_blank" rel="noopener noreferrer">
+                    LeetCode ↗
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-bottom">
+            <span>PORTFOLIO / 2026</span>
+            <span>SCROLL TO EXPLORE ↓</span>
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="section about-section" id="about">
+
+        <div class="section-heading">
+            <span class="section-number">01 / ABOUT</span>
+            <h2>Getting to know <span>me.</span></h2>
+            <p>A little about my education and interests.</p>
+        </div>
+
+        <div class="about-layout">
+
+            <div class="about-description glass-card">
+
+                <span class="small-label">WHO I AM</span>
+
+                <h3>
+                    Building my journey in
+                    <span>technology.</span>
+                </h3>
+
+                <p>
+                    I am a Computer Science and Business Systems
+                    engineering student graduating in 2028.
+                </p>
+
+                <p>
+                    I enjoy programming, solving coding problems,
+                    learning new technologies and developing
+                    real-world applications.
+                </p>
+
+                <p>
+                    My current interests include Java development,
+                    databases, web technologies and software
+                    application development.
+                </p>
+
+                <a href="#contact" class="inline-link">
+                    Connect with me →
+                </a>
+
+            </div>
+
+
+            <div class="education-card glass-card">
+
+                <div class="education-top">
+                    <span class="small-label">EDUCATION</span>
+                    <span class="education-icon">✧</span>
+                </div>
+
+                <h3>B.E.</h3>
+
+                <h4>Computer Science and Business Systems</h4>
+
+                <div class="education-details">
+
+                    <div>
+                        <span>College</span>
+                        <strong>V.S.B. Engineering College</strong>
+                    </div>
+
+                    <div>
+                        <span>Location</span>
+                        <strong>Karur, Tamil Nadu</strong>
+                    </div>
+
+                    <div>
+                        <span>Graduation</span>
+                        <strong>2028</strong>
+                    </div>
+
+                    <div>
+                        <span>CGPA</span>
+                        <strong>8.1 / 10</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+
+    <section class="section skills-section" id="skills">
+
+        <div class="section-heading">
+            <span class="section-number">02 / EXPERTISE</span>
+            <h2>My technical <span>toolkit.</span></h2>
+            <p>Technologies and tools I have worked with.</p>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <span class="skill-icon">J</span>
+                <h3>Java</h3>
+                <p>Programming</p>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon">SQL</span>
+                <h3>SQL</h3>
+                <p>Database Queries</p>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon">H</span>
+                <h3>HTML</h3>
+                <p>Web Structure</p>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon">C</span>
+                <h3>CSS</h3>
+                <p>Web Styling</p>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon">JS</span>
+                <h3>JavaScript</h3>
+                <p>Web Development</p>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon">R</span>
+                <h3>React</h3>
+                <p>Frontend</p>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon">DB</span>
+                <h3>MySQL</h3>
+                <p>Database</p>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon">GH</span>
+                <h3>Git & GitHub</h3>
+                <p>Version Control</p>
+            </div>
+
+            <div class="skill-card">
+                <span class="skill-icon">EX</span>
+                <h3>Excel</h3>
+                <p>Productivity Tool</p>
+            </div>
+
+        </div>
+
+        <div class="concepts-card glass-card">
+
+            <span class="small-label">FUNDAMENTALS</span>
+
+            <div class="concept-tags">
+                <span>Data Structures and Algorithms</span>
+                <span>Object-Oriented Programming</span>
+                <span>DBMS</span>
+                <span>Problem Solving</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+
+    <section class="section projects-section" id="projects">
+
+        <div class="section-heading">
+            <span class="section-number">03 / SELECTED WORK</span>
+            <h2>Projects I've <span>built.</span></h2>
+            <p>Practical applications and collaborative projects.</p>
+        </div>
+
+        <div class="projects-grid">
+
+            <!-- PROJECT 1 -->
+
+            <article class="project-card">
+
+                <div class="project-art civic-art">
+
+                    <span class="project-index">PROJECT / 01</span>
+
+                    <div class="art-orbit orbit-one"></div>
+                    <div class="art-orbit orbit-two"></div>
+
+                    <div class="art-center">CR</div>
+
+                    <span class="art-caption">CIVIC TECHNOLOGY</span>
+
+                </div>
+
+                <div class="project-info">
+
+                    <span class="small-label">WEB APPLICATION</span>
+
+                    <h3>CivicResolve</h3>
+
+                    <p>
+                        AI-Based Solution for Easy Grievance Lodging
+                        and Tracking Across Multiple Departments.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Java</span>
+                        <span>Spring Boot</span>
+                        <span>MySQL</span>
+                    </div>
+
+                    <span class="development-status">
+                        Currently in development
+                    </span>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 2 -->
+
+            <article class="project-card">
+
+                <div class="project-art volunteer-art">
+
+                    <span class="project-index">PROJECT / 02</span>
+
+                    <div class="volunteer-visual">
+                        <div class="vol-circle circle-one"></div>
+                        <div class="vol-circle circle-two"></div>
+                        <div class="vol-circle circle-three"></div>
+                    </div>
+
+                    <span class="art-caption">SMART CONNECTIONS</span>
+
+                </div>
+
+                <div class="project-info">
+
+                    <span class="small-label">WEB APPLICATION</span>
+
+                    <h3>VolunteerConnect</h3>
+
+                    <p>
+                        A smart resource allocation platform
+                        connecting volunteers with NGOs and
+                        social organizations.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>React</span>
+                        <span>Web Development</span>
+                    </div>
+
+                    <div class="project-links">
+
+                        <a href="https://smart-resource-allocation.netlify.app/"
+                           target="_blank" rel="noopener noreferrer">
+                            Live Demo ↗
+                        </a>
+
+                        <a href="https://github.com/joshika086/SRA"
+                           target="_blank" rel="noopener noreferrer">
+                            GitHub ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 3 -->
+
+            <article class="project-card">
+
+                <div class="project-art dsta-art">
+
+                    <span class="project-index">PROJECT / 03</span>
+
+                    <div class="dsta-object">
+                        <div class="dsta-ring"></div>
+                        <div class="dsta-ring ring-two"></div>
+                        <span>DSTA</span>
+                    </div>
+
+                    <span class="art-caption">SPORTS + TECHNOLOGY</span>
+
+                </div>
+
+                <div class="project-info">
+
+                    <span class="small-label">AI-POWERED PLATFORM</span>
+
+                    <h3>Sports Talent Assessment</h3>
+
+                    <p>
+                        An AI-powered platform designed to
+                        democratize sports talent assessment
+                        through video and image analysis.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>AI / ML</span>
+                        <span>Web Development</span>
+                    </div>
+
+                    <div class="project-links">
+
+                        <a href="https://dsta.netlify.app/"
+                           target="_blank" rel="noopener noreferrer">
+                            Live Demo ↗
+                        </a>
+
+                        <a href="https://github.com/joshika086/DSTA"
+                           target="_blank" rel="noopener noreferrer">
+                            GitHub ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- EXPERIENCE SECTION -->
+
+    <section class="section experience-section" id="experience">
+
+        <div class="section-heading">
+            <span class="section-number">04 / EXPERIENCE</span>
+            <h2>Learning through <span>experience.</span></h2>
+        </div>
+
+        <div class="experience-grid">
+
+            <article class="experience-card glass-card">
+
+                <span class="experience-number">01</span>
+
+                <span class="small-label">INTERNSHIP</span>
+
+                <h3>Infosys Springboard</h3>
+
+                <p>
+                    Internship experience involving an
+                    insurance-related software project.
+                </p>
+
+            </article>
+
+            <article class="experience-card glass-card">
+
+                <span class="experience-number">02</span>
+
+                <span class="small-label">INTERNSHIP</span>
+
+                <h3>Pega</h3>
+
+                <p>
+                    Internship experience involving Pega
+                    and enterprise application workflows.
+                </p>
+
+            </article>
+
+        </div>
+
+        <div class="certificate-card glass-card">
+
+            <div class="certificate-symbol">✧</div>
+
+            <div>
+                <span class="small-label">CERTIFICATION</span>
+                <h3>Java Foundation</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="section contact-section" id="contact">
+
+        <div class="section-heading">
+            <span class="section-number">05 / CONTACT</span>
+            <h2>Let's create something <span>useful.</span></h2>
+
+            <p>
+                Open to connecting, learning and exploring
+                software development opportunities.
+            </p>
+        </div>
+
+        <div class="contact-layout">
+
+            <div class="contact-details">
+
+                <a href="mailto:joshika086@gmail.com"
+                   class="contact-link glass-card">
+
+                    <span class="contact-icon">✉</span>
+
+                    <div>
+                        <small>EMAIL</small>
+                        <strong>joshika086@gmail.com</strong>
+                    </div>
+
+                    <span class="contact-arrow">↗</span>
+
+                </a>
+
+                <a href="https://www.linkedin.com/in/joshika-periyasamy-12928a34a"
+                   target="_blank" rel="noopener noreferrer"
+                   class="contact-link glass-card">
+
+                    <span class="contact-icon">in</span>
+
+                    <div>
+                        <small>LINKEDIN</small>
+                        <strong>Connect with me</strong>
+                    </div>
+
+                    <span class="contact-arrow">↗</span>
+
+                </a>
+
+                <a href="https://github.com/joshika086"
+                   target="_blank" rel="noopener noreferrer"
+                   class="contact-link glass-card">
+
+                    <span class="contact-icon">GH</span>
+
+                    <div>
+                        <small>GITHUB</small>
+                        <strong>Explore my repositories</strong>
+                    </div>
+
+                    <span class="contact-arrow">↗</span>
+
+                </a>
+
+                <a href="https://leetcode.com/u/_JOSHIKA_/"
+                   target="_blank" rel="noopener noreferrer"
+                   class="contact-link glass-card">
+
+                    <span class="contact-icon">LC</span>
+
+                    <div>
+                        <small>LEETCODE</small>
+                        <strong>My coding profile</strong>
+                    </div>
+
+                    <span class="contact-arrow">↗</span>
+
+                </a>
+
+            </div>
+
+
+            <div class="contact-message glass-card">
+
+                <span class="small-label">HAVE AN OPPORTUNITY?</span>
+
+                <h3>Let's talk about it.</h3>
+
+                <p>
+                    Feel free to reach out through email.
+                    I'd be happy to connect.
+                </p>
+
+                <a href="mailto:joshika086@gmail.com"
+                   class="button button-primary">
+                    Send an Email ↗
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <a href="#home" class="logo">
+            Joshika<span>.</span>
+        </a>
+
+        <p>Designed and developed by Joshika V. P.</p>
+
+        <p>
+            © <span id="year"></span> Joshika V. P.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <button id="backToTop" aria-label="Back to top">↑</button>
+
+</body>
+</html>
